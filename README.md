@@ -1,1 +1,1 @@
-# juego adivina numero!
+# juego adivina el numero!
